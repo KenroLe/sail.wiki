@@ -9,7 +9,7 @@ I dont think you need anything other than this, update this to provide more info
 ## Launching the modloader
 You can launch the modloader by running either the run.bat for windows or run.sh for linux.
 
-#Developing mods
+# Developing mods
 Developing mods is very similar to what is done on fabric minecraft, the injection API is the exact same and should feel at home for minecraft developers, in fact fabric documentation is extremely useful for us.
 I recommend taking a look at [example mod](https://github.com/KenroLe/sail-example-mod)
 to get your boilerplate.
